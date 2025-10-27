@@ -1,9 +1,9 @@
 import java.util.Arrays;
 
-class GC
+class GC_A1_66_pract8
 {
     int m;
-    Main(int m)
+    GC_A1_66_pract8(int m)
     {
         this.m = m + 1;
     }
@@ -80,9 +80,10 @@ class GC
             }
         }
 
-        GC g = new GC(max);
+        GC_A1_66_pract8 g = new GC_A1_66_pract8(max);
         int k=0;
         int []x = new int [G.length];
         g.Mcolor(k,G,x);
     }
+
 }
